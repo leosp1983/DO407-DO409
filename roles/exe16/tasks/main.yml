@@ -1,0 +1,10 @@
+    - name: Crontab file exists
+      cron:
+        name: Add date and time to a file
+        minute: "*/2"
+        hour: 9-16
+        day: 1-5
+        user: leonardo
+        job: date >> /tmp/teste.txt
+        cron_file: add-date-time
+        state: present

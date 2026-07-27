@@ -1,0 +1,14 @@
+- name: firewalld is enabled
+  service:
+    name: firewalld.service
+    enabled: true
+
+- name: NTP server is enabled
+  service:
+    name: chronyd
+    enabled: true
+
+- name: mariadb is enabled
+  service:
+    name: mariadb.service
+    enabled: true

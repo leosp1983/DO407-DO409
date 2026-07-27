@@ -1,0 +1,33 @@
+    - name: test html page is installed
+      copy:
+        content: "Welcome to the example.com intranet!\n"
+        dest: /var/www/html/index.html
+
+    - name: firewalld enabled and running
+      service:
+        name: firewalld
+        enabled: true
+        state: started
+
+    - name: firewalld permits http service
+      firewalld:
+        service: http
+        permanent: true
+        state: enabled
+        immediate: yes
+
+    - name: httpd enabled and running
+      service:
+        name: httpd
+        enabled: true
+        state: started
+
+    - name: connect to intranet web server
+      uri:
+        url: http://centos05.home.local/
+        return_content: yes
+        status_code: 200
+      register: http
+    
+    - debug: var=http.status
+    - debug: var=http.content

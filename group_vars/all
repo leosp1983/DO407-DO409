@@ -1,0 +1,3 @@
+ansible_hostname: centos05.home.local
+ansible_date_time: 16062020
+system_owner: Leonardo

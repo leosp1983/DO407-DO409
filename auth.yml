@@ -1,0 +1,105 @@
+---
+- hosts: all
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 1
+    include_role:
+     name: exe1
+
+- hosts: centos01.home.local
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 2
+    include_role:
+     name: exe2
+
+  - name: Exercício 3
+    include_role:
+     name: exe3
+
+- hosts: centos05.home.local
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 4
+    include_role:
+     name: exe4
+
+  - name: Exercício 5   
+    include_role:
+     name: exe5
+
+  - name: Exercício 6  
+    include_role:
+     name: exe6
+
+- hosts: all
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 7 
+    include_role:
+     name: exe7
+
+- hosts: centos01.home.local
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 8 
+    include_role:
+     name: exe8
+
+- hosts: centos05.home.local
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 9
+    include_role:
+     name: exe9
+
+  - name: Exercício 10 
+    include_role:
+     name: exe10
+
+  - name: Exercício 11
+    include_role:
+     name: exe11
+
+  - name: Exercício 12
+    include_role:
+     name: exe12
+
+  - name: Exercício 13 
+    include_role:
+     name: exe13
+
+- hosts: serversb
+  gather_facts: no
+  serial: 1
+
+  tasks:
+
+  - name: Exercício 14
+    include_role:
+     name: exe14
+
+- hosts: centos05.home.local
+  gather_facts: no
+
+  tasks:
+
+  - name: Exercício 15 
+    include_role:
+     name: exe15
+
+  - name: Exercício 16 
+    include_role:
+     name: exe16

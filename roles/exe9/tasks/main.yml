@@ -1,0 +1,22 @@
+- name: Touch a file and set permissions
+  file:
+    path: /tmp/file.txt
+    owner: leonardo
+    group: leonardo
+    mode: 0640
+    state: touch
+    
+- name: Add a line of text to a file
+  lineinfile:
+    path: /tmp/file.txt
+    line: 'teste modulo lineinfile'
+    state: present
+
+- name: Add additional lines to a file
+  blockinfile:
+    path: /tmp/file.txt
+    block: |
+      teste primeira linha modulo blockinfile
+      teste segunda linha modulo blockinfile
+    state: present
+    marker: "teste de parametro marker"

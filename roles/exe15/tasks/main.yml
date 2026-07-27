@@ -1,0 +1,6 @@
+  - name: Modify sudo config to allow webadmin users sudo without a password
+    lineinfile:
+      dest: "/etc/sudoers"
+      state: "present"
+      regexp: "^%leonardo"
+      line: "%leonardo ALL=(ALL) NOPASSWD: ALL"

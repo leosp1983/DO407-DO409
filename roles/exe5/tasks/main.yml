@@ -1,0 +1,6 @@
+- yum:
+    name: httpd
+    state: latest
+  register: apache
+
+- debug: var=apache.results

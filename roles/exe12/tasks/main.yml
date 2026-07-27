@@ -1,0 +1,7 @@
+    - name: Copy a file to managed hosts and set attributes
+      copy:
+        src: /tmp/users.txt
+        dest: /tmp/
+        owner: leonardo
+        group: leonardo
+        mode: u+rwx,g-rwx,o-rwx

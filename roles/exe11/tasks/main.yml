@@ -1,0 +1,4 @@
+- name: synchronize local file to remote files
+  synchronize:
+    src: /tmp/teste.txt
+    dest: /tmp/teste.txt
